@@ -1,0 +1,29 @@
+{
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.36",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.2.1",
+    "@langchain/langgraph": "^1.4.5",
+    "@langchain/ollama": "^1.2.7",
+    "@langchain/textsplitters": "^1.0.1",
+    "axios": "^1.18.1",
+    "commander": "^15.0.0",
+    "dotenv": "^17.4.2",
+    "hnswlib-node": "^3.0.0",
+    "langchain": "^1.4.5",
+    "langsmith": "^0.7.11",
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/commander": "^2.12.5",
+    "@types/node": "^25.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
